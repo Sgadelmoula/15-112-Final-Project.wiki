@@ -1,5 +1,8 @@
 # **Driver-less 2-D car simulation**
 _Fundamentals Of Programming and Computer Science Final Project_
+
+***
+
 _By: Sara Gadelmoula_
 
 ***
