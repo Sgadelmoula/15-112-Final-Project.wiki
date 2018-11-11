@@ -1,4 +1,4 @@
-# **Driver-less 2-D car simulation**
+# **A 2-D smart car simulation**
 _Fundamentals Of Programming and Computer Science-- Final Project_
 
 ***
